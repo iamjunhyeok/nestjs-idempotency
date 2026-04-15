@@ -1,0 +1,46 @@
+{
+  "name": "@iamjunhyeok/idempotency",
+  "version": "0.0.1",
+  "description": "Idempotency decorator and module for Nest.js HTTP APIs.",
+  "author": "iamjunhyeok",
+  "license": "MIT",
+  "keywords": [
+    "nestjs",
+    "nest",
+    "idempotency",
+    "idempotent",
+    "decorator",
+    "interceptor",
+    "http"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamjunhyeok/nestjs-idempotency.git",
+    "directory": "libs/idempotency"
+  },
+  "bugs": {
+    "url": "https://github.com/iamjunhyeok/nestjs-idempotency/issues"
+  },
+  "homepage": "https://github.com/iamjunhyeok/nestjs-idempotency#readme",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^10.0.0 || ^11.0.0",
+    "@nestjs/core": "^10.0.0 || ^11.0.0",
+    "reflect-metadata": "^0.1.13 || ^0.2.0",
+    "rxjs": "^7.0.0"
+  }
+}
